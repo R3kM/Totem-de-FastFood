@@ -1,0 +1,79 @@
+.lanches-container {
+  background-color: #f8f8f8;
+  min-height: 100vh;
+  padding: 20px;
+  font-family: sans-serif;
+}
+
+.lanches-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.grid-lanches {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.card-lanche {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+  text-align: center;
+  transition: 0.3s;
+}
+
+.image-box {
+  background: #fdfdfd;
+  padding: 20px;
+}
+
+.image-box img {
+  width: 150px;
+  height: auto;
+}
+
+.info-lanche {
+  padding: 15px;
+}
+
+.preco {
+  font-weight: bold;
+  color: #2d2d2d;
+}
+
+.seta-desc {
+  background: none;
+  border: none;
+  color: #777;
+  font-size: 12px;
+  cursor: pointer;
+  margin: 10px 0;
+}
+
+.descricao-texto {
+  font-size: 13px;
+  color: #666;
+  padding: 10px;
+  background: #f9f9f9;
+  border-radius: 8px;
+}
+
+.btn-comprar {
+  background-color: #ffbc0d; /* Amarelo tipo Mc */
+  border: none;
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.btn-comprar:hover {
+  background-color: #e5a900;
+}
